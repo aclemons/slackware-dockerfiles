@@ -1,4 +1,4 @@
-FROM aclemons/slackware:current@sha256:20b29eabc89ff3cf4f89a75eeab94bfce96115abc94a4853065c3838e3247edd
+FROM aclemons/slackware:current@sha256:8a651d81c16bfbec1060ccda4ee2d6cfa004934a8d32b614c32676c6860dbb48
 
 COPY scripts/install_all.sh /
 
